@@ -5,6 +5,13 @@ author: mayuna
 sort-index: 5
 ---
 
+# 1.11.8
+
+### Minor
+- Updated to Hytale `0.8.1`
+- Voile now supports versions `>=0.8.0 <0.9.0`
+
+
 # 1.11.7
 
 ### Minor
